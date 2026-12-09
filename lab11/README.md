@@ -90,6 +90,12 @@ npm test
 
 ## Підготовка до Render
 
+Назва сервісу: `web-programming-lab11-todo`.
+Адреси для перевірки після завершення розгортання:
+
+- [Swagger UI](https://web-programming-lab11-todo.onrender.com/api-docs/).
+- [Список завдань](https://web-programming-lab11-todo.onrender.com/api/v1/todoItem).
+
 Сервер слухає `0.0.0.0`, порт береться з `PORT` або дорівнює 3000.
 OpenAPI використовує `RENDER_EXTERNAL_URL`, якщо її надає Render,
 і локальну адресу в іншому разі.
