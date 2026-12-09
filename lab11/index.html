@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторна робота №11 — REST API</title>
+</head>
+
+<body>
+  <main>
+    <nav aria-label="Навігація">
+      <a href="../index.html">До переліку лабораторних робіт</a>
+    </nav>
+
+    <h1>Лабораторна робота №11</h1>
+    <h2>Розробка та документування REST API без бази даних</h2>
+    <p>Застосунок на Express.js для роботи із завданнями TodoItem. API підтримує отримання списку,
+      отримання одного завдання, створення, повне оновлення та видалення завдань.
+      Дані зберігаються в пам’яті та відновлюються до початкових після перезапуску сервера.</p>
+
+    <section aria-labelledby="swagger-heading">
+      <h2 id="swagger-heading">Документація Swagger UI</h2>
+      <p><a href="http://localhost:3000/api-docs/">Відкрити локальний Swagger UI</a></p>
+      <p>Для використання локальної документації спочатку запустіть сервер на своєму комп’ютері.
+        З кореня репозиторію <code>labs</code> виконайте:</p>
+      <pre><code>cd lab11
+npm ci
+npm start</code></pre>
+      <p>Якщо сервер запущено на іншому порту, замініть <code>3000</code> в адресі документації.</p>
+      <p>Публічне посилання на Swagger UI буде додано після розгортання лабораторної роботи на Render.</p>
+    </section>
+
+    <section aria-labelledby="routes-heading">
+      <h2 id="routes-heading">Маршрути API</h2>
+      <ul>
+        <li><code>GET /api/v1/todoItem</code> — отримати список завдань.</li>
+        <li><code>GET /api/v1/todoItem/:id</code> — отримати завдання за ідентифікатором.</li>
+        <li><code>POST /api/v1/todoItem</code> — створити завдання.</li>
+        <li><code>PUT /api/v1/todoItem/:id</code> — повністю оновити завдання.</li>
+        <li><code>DELETE /api/v1/todoItem/:id</code> — видалити завдання.</li>
+      </ul>
+      <p>Для перевірки запитів у Swagger UI виберіть операцію, натисніть <strong>Try it out</strong>,
+        заповніть параметри та натисніть <strong>Execute</strong>.</p>
+    </section>
+  </main>
+</body>
+
+</html>
